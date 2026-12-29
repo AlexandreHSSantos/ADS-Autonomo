@@ -4,8 +4,9 @@ Repositório dedicado à execução prática do meu **Curso Autônomo de Anális
 
 > **Autor:** Alexandre Henrique Souza Santos (Alex)  
 > **Plano completo na raiz:** `Curso Autônomo de ADS Plano de Estudos - Projeto Geral.pdf`  
-> **Status atual:** Semestre 1 em andamento *(em pausa estratégica durante o fechamento do semestre 2026/2 e provas na faculdade)*  
-> **Última atualização:** Novembro de 2026
+> **Cronograma ativo (férias):** [`CRONOGRAMA_FERIAS_S1.md`](./CRONOGRAMA_FERIAS_S1.md) *(Opção A1 — 6 semanas, 3h/dia Seg–Sex + Sprint de Sábado até 2h)*  
+> **Status atual:** Semestre 1 retomado em ciclo intensivo de férias *(Onda 1: Java + Banco de Dados → Onda 2: Estruturas de Dados em C)*  
+> **Última atualização:** Dezembro de 2026
 
 ---
 
@@ -33,7 +34,7 @@ Sou **Alexandre Henrique Souza Santos (Alex)**, estudante de **Ciência da Compu
 
 ### 🎓 Quem sou e onde estudo
 
-Sou graduando do **2º período de Ciência da Computação** (noturno) na UniALFA, tendo iniciado a faculdade no primeiro semestre de 2026. Concilio a rotina universitária com trabalho de meio período e estudos práticos diários voltados ao desenvolvimento de software.
+Sou graduando em **Ciência da Computação** (noturno) na UniALFA, tendo iniciado a faculdade no primeiro semestre de 2026 e recém-concluído o **2º período (2026/2)**. Durante o período letivo concilio a rotina universitária com trabalho de meio período e estudos práticos diários voltados ao desenvolvimento de software.
 
 Meu foco como estudante é unir a base teórica e matemática da graduação com a construção de projetos reais — priorizando entender os fundamentos de cada linguagem e arquitetura antes de depender de abstrações ou frameworks.
 
@@ -48,7 +49,7 @@ Meu foco como estudante é unir a base teórica e matemática da graduação com
   * **Comunicação e Expressão.**
   * **Probabilidade e Estatística:** desenvolvimento de uma pesquisa quantitativa sobre a expectativa salarial de 100 estudantes de TI, envolvendo estatística descritiva, testes qui-quadrado, tratamento de dados em planilha e redação de relatório acadêmico técnico (11 páginas).
 
-* **2º Período (2026/2 — Em andamento):**
+* **2º Período (2026/2 — Concluído):**
   * **Estruturas de Dados Fundamentais**
   * **Gerenciamento de Projetos / Projeto de Extensão I** *(origem do projeto BioHub-LAB)*
   * **Interação Homem-Máquina (IHM)**
@@ -60,12 +61,10 @@ Meu foco como estudante é unir a base teórica e matemática da graduação com
 
 Estruturei esta trilha para complementar a carga teórica da graduação com prática voltada ao mercado — sem jamais substituir o rigor do bacharelado:
 
-* **Semestre 1 (Iniciado em outubro de 2026 — em pausa estratégica durante o fechamento de semestre e provas da faculdade):**
-  * **Estruturas de Dados em C:** revisão de tipos, funções, escopo, compilação com GCC (`-Wall -Wextra -std=c99`), introdução a ponteiros, endereços de memória, matrizes e `struct`.
-  * **Matemática Discreta:** lógica proposicional, conectivos, tabelas-verdade, equivalências (Leis de De Morgan, contrapositiva), álgebra booleana e portas lógicas.
-  * **Arquitetura de Computadores:** bits e bytes, bases numéricas (decimal, binário, hexadecimal), representação de negativos em complemento de dois, *overflow* e ponto flutuante (IEEE 754).
-  * **Programação Orientada a Objetos em Java:** fundamentos de JDK, JVM, bytecode, tipagem, controle de fluxo e métodos estáticos.
-  * **Sistemas de Informação e Banco de Dados:** pirâmide dado–informação–conhecimento, pilares de sistemas de informação, processos de negócio e persistência inicial em arquivos.
+* **Semestre 1 (Iniciado em outubro de 2026 — retomado em ciclo de férias de 6 semanas no formato de duas ondas por sinergia, conforme `CRONOGRAMA_FERIAS_S1.md`):**
+  * **Onda 1 (Semanas 1–4):** **Programação Orientada a Objetos em Java** (classes, encapsulamento, herança, polimorfismo, interfaces, coleções, exceções, JUnit, SOLID e projeto) + **Sistemas de Informação e Banco de Dados** (processos de negócio, persistência em arquivos, SGBD/PostgreSQL, MER, modelo relacional, SQL, normalização, ACID, JDBC e projeto).
+  * **Onda 2 (Semanas 5–6):** **Estruturas de Dados em C** (tipos, funções, compilação GCC `-Wall -Wextra -std=c99`, ponteiros, aritmética de ponteiros, *heap* com `malloc`/`free`, listas, pilhas, filas, recursão, árvores, ordenação, hash e mini biblioteca).
+  * **Fechamento pós-férias (3º período):** **Matemática Discreta** (lógica proposicional, álgebra booleana, demonstrações, indução, combinatória e grafos) + **Arquitetura de Computadores** (bits/bytes, lógica digital, Von Neumann, Assembly, hierarquia de memória/cache e pipeline).
 * **Horizonte planejado (Semestres 2 a 5):** Sistemas Operacionais (Linux/WSL2), Algoritmos Avançados, Redes, Engenharia de Software, Back-end (Spring Boot), Front-end moderno (React/TypeScript), Banco de Dados Avançado, Estatística com Python, Segurança, Nuvem (AWS), Inteligência Artificial/ML, Sistemas Distribuídos e Mobile.
 * **Cursos livres complementares:** estudos práticos de **HTML5 e CSS3** (Curso em Vídeo) e base de lógica e programação em **Python**.
 
@@ -75,7 +74,7 @@ Estruturei esta trilha para complementar a carga teórica da graduação com pr�
 
 #### 1. BioHub-LAB — Portal Acadêmico da Liga de Biotecnologia
 * **Contexto:** Projeto real desenvolvido na disciplina de Projeto de Extensão I / Gerenciamento de Projetos (UniALFA) por uma equipe de 8 estudantes de Ciência da Computação, tendo como cliente real a **Liga Acadêmica de Biotecnologia (LAB)**, formada por alunos de Biomedicina. Orçamento zero (R\$ 0,00), utilizando exclusivamente ferramentas gratuitas.
-* **Meu papel:** Gerente de Execução e desenvolvedor Front-end, atuando na construção das interfaces principais, organização da entrega e transição técnica para a integração com o back-end.
+* **Meu papel:** Gerente de Execução e desenvolvedor **Front-end**, atuando na construção das interfaces principais e organização das entregas da equipe *(a implementação da camada de back-end ficou fora do meu escopo prático neste projeto)*.
 * **Problema resolvido:** Centralizar notícias, artigos científicos e encontros acadêmicos antes dispersos em grupos informais, oferecendo ainda uma área restrita para que membros da liga publiquem conteúdos diretamente pelo celular.
 * **Evolução técnica e decisões de arquitetura:**
   1. **Do protótipo estático à arquitetura completa:** o projeto começou como página estática no GitHub Pages e previa inicialmente SQLite e Tailwind CSS.
@@ -88,7 +87,7 @@ Estruturei esta trilha para complementar a carga teórica da graduação com pr�
 * **Evolução do projeto:**
   1. **Da ideia inicial ao protótipo UI/UX:** evoluiu de um conceito simples em Python CLI para uma aplicação web em formato **SPA (Single Page Application)** com 3 abas (*Principal*, *Histórico* e *Conta*), navegação por barra inferior fixa, seletor modal flutuante com 12 temas de cores, layout em **CSS Grid (`1.6fr 1fr`)** priorizando o temporizador, notificações visuais (*Toast*) e alertas sonoros gerados via **Web Audio API**.
   2. **Reconstrução modular para fixação:** o front-end foi reestruturado em 10 módulos práticos, com um dicionário próprio de consulta de tags/propriedades e padronização de seletores semânticos em português, priorizando escrita manual de código para domínio da sintaxe.
-  3. **Evolução para Full-Stack (em andamento):** transição do armazenamento local (`localStorage`) para um back-end próprio em **Python Flask + Supabase (PostgreSQL)**, conectando a interface a uma API REST com tabela de tarefas e reaproveitando na prática a arquitetura estudada no BioHub-LAB.
+  3. **Evolução para Full-Stack (próxima etapa em andamento nas férias):** preparação para sair do armazenamento local (`localStorage`) e iniciar, na prática, a construção de um back-end próprio com **Python Flask + Supabase (PostgreSQL)** em paralelo aos estudos de Banco de Dados deste curso.
 
 ---
 
@@ -104,7 +103,7 @@ Registro transparente do meu momento técnico atual, refletindo o que já domino
 | **JavaScript (Vanilla)** | Iniciante em prática ativa | Manipulação de DOM, eventos, filtros, modais, `localStorage` e base de `fetch`/`async` |
 | **C** | Base acadêmica / introdutória | Compilação via GCC, tipos, funções, introdução a ponteiros, matrizes e `struct` |
 | **Java** | Introdutório | Fundamentos de JDK/JVM, sintaxe básica, tipagem e métodos estáticos |
-| **Back-end & Dados** | Em construção prática | Conceitos de API REST (GET/POST, JSON, CORS), `.env`, **Flask**, **Supabase (PostgreSQL)** e **Firebase Auth** |
+| **Back-end & Dados** | Em início de estudo prático | Entrando na base sólida de modelagem relacional, **SQL / PostgreSQL** e **JDBC** neste curso, e preparando os primeiros passos em API REST com **Flask** + **Supabase** no *To Do Focus* |
 | **Git, GitHub & Deploy** | Prática contínua | Fluxo com *branches*, Pull Requests, GitHub Desktop, deploy e previews na **Vercel** |
 | **Gestão & Ferramentas** | Prática acadêmica | VS Code, GCC (MinGW), Trello (Kanban), ProjectLibre, Figma (leitura de protótipos), Windows e exploração de Linux (Fedora) |
 
@@ -120,10 +119,10 @@ Registro transparente do meu momento técnico atual, refletindo o que já domino
 
 ### 🎯 Próximos Passos
 
-* Concluir a integração completa de back-end (**Flask + Supabase + Firebase Auth**) e a entrega final do **BioHub-LAB**.
-* Finalizar a conexão do **To Do Focus** com sua própria API em Flask + Supabase.
-* Aprofundar a prática de **JavaScript puro** (DOM, eventos e consumo assíncrono de APIs).
-* Encerrar o 2º período na UniALFA e retomar o ritmo deste **Curso Autônomo de ADS** a partir do Semestre 1 (persistência em arquivos em SI/BD, avanço em ponteiros/`struct` em C e classes/objetos em POO com Java).
+* Executar a **Onda 1** do ciclo de férias (`CRONOGRAMA_FERIAS_S1.md`): concluir **Sistemas de Informação e Banco de Dados** (fechamento de `aula01.c`, modelagem, SQL/PostgreSQL, normalização e JDBC) e **POO em Java** (classes até projeto final integrado).
+* Executar a **Onda 2** do ciclo de férias: imersão completa em **Estruturas de Dados em C** (Aulas 3 a 10 e mini biblioteca modularizada).
+* Em paralelo, iniciar a implementação do back-end (**Python Flask + Supabase**) no **To Do Focus**, aproveitando os fundamentos de modelagem e banco de dados estudados na Onda 1.
+* Na volta às aulas do 3º período na UniALFA, concluir o Semestre 1 do ADS com a dupla **Matemática Discreta + Arquitetura de Computadores**.
 
 ---
 
